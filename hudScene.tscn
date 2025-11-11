@@ -1,0 +1,28 @@
+[gd_scene load_steps=2 format=3 uid="uid://c7rnm26kbr4y8"]
+
+[ext_resource type="Script" uid="uid://bh4t1aydfrpff" path="res://fps_counter.gd" id="1_3rac8"]
+
+[node name="VBoxContainer" type="VBoxContainer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 9.0
+offset_top = 6.0
+offset_right = 9.0
+offset_bottom = 6.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="FPSCounter" type="Label" parent="."]
+layout_mode = 2
+text = "FPS Unknown"
+script = ExtResource("1_3rac8")
+
+[node name="Help" type="Label" parent="."]
+layout_mode = 2
+text = "Controls
+--------
+WASD keys to move
+Shift to sprint
+Tab shows/hides this help screen.
+ESC to quit"

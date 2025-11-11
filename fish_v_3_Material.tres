@@ -1,0 +1,42 @@
+[gd_resource type="ShaderMaterial" load_steps=3 format=3 uid="uid://drwygde8rapnk"]
+
+[ext_resource type="Shader" uid="uid://du8aoijxymsym" path="res://ManualConversion_Fish_Swimming_Motions.gdshader" id="1_4r8qk"]
+[ext_resource type="Texture2D" uid="uid://b3nooxurcqjht" path="res://Assets/Fish PolyPack/PolyPackFish.png" id="2_74guw"]
+
+[resource]
+resource_name = "Material"
+render_priority = 0
+shader = ExtResource("1_4r8qk")
+shader_parameter/albedo = Color(1, 1, 1, 1)
+shader_parameter/texture_albedo = ExtResource("2_74guw")
+shader_parameter/albedo_texture_size = Vector2i(256, 256)
+shader_parameter/point_size = 1.0
+shader_parameter/roughness = 1.0
+shader_parameter/metallic_texture_channel = Vector4(1, 0, 0, 0)
+shader_parameter/specular = 0.5
+shader_parameter/metallic = 0.0
+shader_parameter/emission = Color(0, 0, 0, 1)
+shader_parameter/emission_energy = 1.0
+shader_parameter/uv1_scale = Vector3(1, 1, 1)
+shader_parameter/uv1_offset = Vector3(0, 0, 0)
+shader_parameter/uv2_scale = Vector3(1, 1, 1)
+shader_parameter/uv2_offset = Vector3(0, 0, 0)
+shader_parameter/_AutomaticSwimVisualization = 1.0
+shader_parameter/_AutomaticSwimSpeed = 2.0
+shader_parameter/_CurrentSwimTime = 400.0
+shader_parameter/_TailMaskFalloff = 3.0
+shader_parameter/_TailWaveLength = 0.06
+shader_parameter/_TailRollOffset = 0.0
+shader_parameter/_TailRollAmplitude = 0.14
+shader_parameter/_TailYawAmplitude = 0.05
+shader_parameter/_YawRotationAmplitude = 0.02
+shader_parameter/_YawRotationOffset = 0.0
+shader_parameter/_SideToSideAmplitude = 0.5
+shader_parameter/_SideToSideOffset = 0.0
+shader_parameter/_YawCurl = 0.0
+shader_parameter/_YawCurlMaxDegrees = 160.0
+shader_parameter/_PitchCurl = 0.0
+shader_parameter/minZ = -0.03990911
+shader_parameter/maxZ = 0.03990911
+shader_parameter/minX = -0.4839126
+shader_parameter/maxX = 0.38404056

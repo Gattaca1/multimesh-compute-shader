@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://bdr3saxakftvs"
+path="res://.godot/imported/transform_multiply.glsl-4933e0dc2daa56749390d4ff91333a60.res"
+
+[deps]
+
+source_file="res://transform_multiply.glsl"
+dest_files=["res://.godot/imported/transform_multiply.glsl-4933e0dc2daa56749390d4ff91333a60.res"]
+
+[params]
+
